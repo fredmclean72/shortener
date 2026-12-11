@@ -1,0 +1,106 @@
+[18-Aug-2026 06:28:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'article_title' in 'INSERT INTO' in /home/pydawgos/public_html/therulss.com/create.php:128
+Stack trace:
+#0 /home/pydawgos/public_html/therulss.com/create.php(128): mysqli->prepare()
+#1 {main}
+  thrown in /home/pydawgos/public_html/therulss.com/create.php on line 128
+[18-Aug-2026 06:39:18 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'article_title' in 'INSERT INTO' in /home/pydawgos/public_html/therulss.com/create.php:93
+Stack trace:
+#0 /home/pydawgos/public_html/therulss.com/create.php(93): mysqli->prepare()
+#1 {main}
+  thrown in /home/pydawgos/public_html/therulss.com/create.php on line 93
+[18-Aug-2026 06:39:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'article_title' in 'INSERT INTO' in /home/pydawgos/public_html/therulss.com/create.php:93
+Stack trace:
+#0 /home/pydawgos/public_html/therulss.com/create.php(93): mysqli->prepare()
+#1 {main}
+  thrown in /home/pydawgos/public_html/therulss.com/create.php on line 93
+[18-Aug-2026 06:40:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'article_title' in 'INSERT INTO' in /home/pydawgos/public_html/therulss.com/create.php:93
+Stack trace:
+#0 /home/pydawgos/public_html/therulss.com/create.php(93): mysqli->prepare()
+#1 {main}
+  thrown in /home/pydawgos/public_html/therulss.com/create.php on line 93
+[18-Aug-2026 08:34:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php:8
+Stack trace:
+#0 /home/pydawgos/public_html/therulss.com/config.php(8): mysqli->__construct()
+#1 /home/pydawgos/public_html/therulss.com/create.php(3): require('/home/pydawgos/...')
+#2 {main}
+  thrown in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[18-Aug-2026 08:34:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php:8
+Stack trace:
+#0 /home/pydawgos/public_html/therulss.com/config.php(8): mysqli->__construct()
+#1 /home/pydawgos/public_html/therulss.com/create.php(3): require('/home/pydawgos/...')
+#2 {main}
+  thrown in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[18-Aug-2026 08:34:40 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php:8
+Stack trace:
+#0 /home/pydawgos/public_html/therulss.com/config.php(8): mysqli->__construct()
+#1 /home/pydawgos/public_html/therulss.com/create.php(3): require('/home/pydawgos/...')
+#2 {main}
+  thrown in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[18-Aug-2026 08:43:39 UTC] PHP Warning:  Undefined variable $MTBFqStcqgqU8twdo21OreX7wefz in /home/pydawgos/public_html/therulss.com/create.php on line 19
+[18-Aug-2026 08:44:02 UTC] PHP Warning:  Undefined variable $MTBFqStcqgqU8twdo21OreX7wefz in /home/pydawgos/public_html/therulss.com/create.php on line 19
+[18-Aug-2026 08:46:29 UTC] PHP Warning:  Undefined variable $MTBFqStcqgqU8twdo21OreX7wefz in /home/pydawgos/public_html/therulss.com/create.php on line 19
+[18-Aug-2026 08:46:58 UTC] PHP Warning:  Undefined variable $MTBFqStcqgqU8twdo21OreX7wefz in /home/pydawgos/public_html/therulss.com/create.php on line 19
+[18-Aug-2026 08:59:52 UTC] PHP Warning:  Undefined variable $g5WzYh26shGxdUWlq3AyG in /home/pydawgos/public_html/therulss.com/create.php on line 21
+[18-Aug-2026 09:00:08 UTC] PHP Warning:  Undefined variable $g5WzYh26shGxdUWlq3AyG in /home/pydawgos/public_html/therulss.com/create.php on line 21
+[18-Aug-2026 09:00:17 UTC] PHP Warning:  Undefined variable $g5WzYh26shGxdUWlq3AyG in /home/pydawgos/public_html/therulss.com/create.php on line 21
+[19-Aug-2026 06:42:05 UTC] PHP Parse error:  Unclosed '{' on line 108 in /home/pydawgos/public_html/therulss.com/create.php on line 527
+[02-Sep-2026 09:02:42 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[05-Sep-2026 09:01:48 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[08-Sep-2026 09:01:58 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[08-Sep-2026 09:01:59 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[08-Sep-2026 09:01:59 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[08-Sep-2026 09:01:59 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[08-Sep-2026 09:01:59 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[08-Sep-2026 09:02:01 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[10-Sep-2026 09:10:51 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[12-Sep-2026 09:01:47 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[17-Sep-2026 09:02:42 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Oct-2026 09:09:13 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Oct-2026 09:09:13 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Oct-2026 09:09:13 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Oct-2026 09:09:13 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Oct-2026 09:09:13 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Oct-2026 09:09:14 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Oct-2026 09:09:14 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Oct-2026 09:09:15 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Oct-2026 09:09:15 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Oct-2026 09:09:16 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Oct-2026 09:09:16 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Oct-2026 09:09:16 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Oct-2026 09:09:17 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Oct-2026 09:09:17 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Oct-2026 09:09:17 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[27-Oct-2026 09:05:27 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Nov-2026 14:06:05 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[02-Nov-2026 14:06:05 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[05-Nov-2026 10:01:33 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[10-Nov-2026 10:07:30 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[10-Nov-2026 10:07:30 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[15-Nov-2026 10:01:29 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[15-Nov-2026 10:01:33 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[19-Nov-2026 15:55:10 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:09:54 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:08 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:17 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:19 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:21 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:23 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:27 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:27 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:31 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:31 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:32 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:35 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:35 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:38 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:39 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:39 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:42 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:48 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:48 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:50 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:10:51 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[21-Nov-2026 04:11:03 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'pydawgos_rulssthe'@'localhost' (using password: YES) in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[08-Dec-2026 10:05:07 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[10-Dec-2026 10:17:52 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
+[10-Dec-2026 10:17:56 UTC] PHP Warning:  mysqli::__construct(): (HY000/2002): No such file or directory in /home/pydawgos/public_html/therulss.com/config.php on line 8
